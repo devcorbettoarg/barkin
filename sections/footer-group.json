@@ -33,7 +33,7 @@
           "type": "menu",
           "settings": {
             "heading": "Resources",
-            "menu": ""
+            "menu": "footer-menu-resouces"
           }
         }
       },

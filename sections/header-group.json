@@ -15,7 +15,7 @@
       "type": "barkin-header",
       "name": "Barkin header - BFCM",
       "settings": {
-        "announcement": "BLACK FRIDAY: 20% off on all sets and select a free gift with purchases above £40",
+        "announcement": "Free delivery on orders above £25",
         "menu": "main-menu-desktop",
         "mobile_menu": "main-menu-mobile",
         "enable_country_selector": true,

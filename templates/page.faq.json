@@ -24,8 +24,8 @@
           "type": "question",
           "settings": {
             "category": "Ordering",
-            "question": "What payment methods do you accept?",
-            "answer": "<p>We accept all major credit cards, as well as payments through third-party processors.</p>"
+            "question": "{{ page.metafields.custom.faqs.value.question.value }}",
+            "answer": "<p>{{ page.title }}</p>{{ page.metafields.custom.faqs.value.answer | metafield_tag }}"
           }
         },
         "ordering_stock": {

@@ -23,121 +23,121 @@
         "ordering_payment": {
           "type": "question",
           "settings": {
-            "category": "Ordering",
-            "question": "{{ page.metafields.custom.faqs.value.question.value }}",
-            "answer": "<p>{{ page.title }}</p>{{ page.metafields.custom.faqs.value.answer | metafield_tag }}"
+            "category": "Поръчки",
+            "question": "Какви методи на плащане приемате?",
+            "answer": "<p>Приемаме всички основни кредитни карти, както и плащания чрез външни платежни доставчици.</p>"
           }
         },
         "ordering_stock": {
           "type": "question",
           "settings": {
-            "category": "Ordering",
-            "question": "Will my favorite product be back in stock soon?",
-            "answer": "<p>We do our best to keep all products in our inventory in stock, so your go-to item should be available soon! When an item is unavailable, the product listing will include an email submission form, allowing you to be notified as soon as it’s back in stock.</p>"
+            "category": "Поръчки",
+            "question": "Ще бъде ли любимият ми продукт отново наличен скоро?",
+            "answer": "<p>Стараем се да поддържаме всички продукти в наличност, така че любимият ви продукт би трябвало да се върне скоро! Ако даден продукт е изчерпан, на страницата му ще намерите поле за имейл. Оставете адреса си, за да получите известие веднага щом отново е наличен.</p>"
           }
         },
         "ordering_confirmation": {
           "type": "question",
           "settings": {
-            "category": "Ordering",
-            "question": "Will I receive an order confirmation?",
-            "answer": "<p>Yes, after placing your order, you should receive an email confirmation. If you don’t see it, please check your spam folder.</p>"
+            "category": "Поръчки",
+            "question": "Ще получа ли потвърждение на поръчката?",
+            "answer": "<p>Да, след като направите поръчка, ще получите потвърждение по имейл. Ако не го откривате, проверете папката „Спам“.</p>"
           }
         },
         "shipping_where": {
           "type": "question",
           "settings": {
-            "category": "Shipping",
-            "question": "Where do you ship?",
-            "answer": "<p>We currently ship in the UK and the US.</p>"
+            "category": "Доставка",
+            "question": "До кои държави доставяте?",
+            "answer": "<p>В момента доставяме само в България.</p>"
           }
         },
         "shipping_time": {
           "type": "question",
           "settings": {
-            "category": "Shipping",
-            "question": "How long will shipping take?",
-            "answer": "<p>We strive to ship promptly. Shipping time frames vary widely depending on your location, with most of our orders taking 2-5 business days.</p>"
+            "category": "Доставка",
+            "question": "Колко време отнема доставката?",
+            "answer": "<p>Стараем се да изпращаме поръчките възможно най-бързо. Срокът за доставка зависи от местоположението ви, като повечето поръчки пристигат в рамките на 2–5 работни дни.</p>"
           }
         },
         "returns_product": {
           "type": "question",
           "settings": {
-            "category": "Returns & Exchanges",
-            "question": "Can I return or exchange a product?",
-            "answer": "<p>We hope that you are happy with your purchase. However, if for any reason you are not completely satisfied you may return your item in its original condition for a full refund within 30 days of delivery. Due to hygienic reasons we cannot accept items that may have been used or opened.</p><p>The cost of returning the item is payable by the customer unless being returned due to our negligence.</p><p>Please view our <a href=\"/policies/refund-policy\">return policy</a> for more information.</p>"
+            "category": "Връщане и замяна",
+            "question": "Мога ли да върна или заменя продукт?",
+            "answer": "<p>Надяваме се да сте доволни от покупката си. Ако по някаква причина не сте напълно удовлетворени, можете да върнете продукта в първоначалното му състояние в рамките на 14 дни от получаването и да получите пълно възстановяване на сумата. По хигиенни съображения не приемаме отваряни или използвани продукти.</p><p>Разходите за връщане са за сметка на клиента, освен ако връщането се дължи на грешка от наша страна.</p><p>За повече информация вижте нашата политика за връщане.</p>"
           }
         },
         "returns_shipping": {
           "type": "question",
           "settings": {
-            "category": "Returns & Exchanges",
-            "question": "Are shipping fees refundable?",
-            "answer": "<p>Shipping fees are non-refundable, and the customer is responsible for the return shipping costs.</p>"
+            "category": "Връщане и замяна",
+            "question": "Възстановяват ли се разходите за доставка?",
+            "answer": "<p>Разходите за доставка не се възстановяват, а разходите за връщане са за сметка на клиента.</p>"
           }
         },
         "returns_initiate": {
           "type": "question",
           "settings": {
-            "category": "Returns & Exchanges",
-            "question": "How do I initiate a return?",
-            "answer": "<p>Please email us at <a href=\"mailto:returns@barkinandmeowson.com\">returns@barkinandmeowson.com</a> to initiate a return.</p>"
+            "category": "Връщане и замяна",
+            "question": "Как да заявя връщане?",
+            "answer": "<p>За да заявите връщане, изпратете ни имейл на <a href=\"mailto:returns@barkinandmeowson.eu\" title=\"mailto:returns@barkinandmeowson.eu\">returns@barkinandmeowson.eu.</a></p>"
           }
         },
         "products_parabens": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Are your products paraben-free?",
-            "answer": "<p>Absolutely! Only the best for our 4-legged loved ones! Shop with confidence, knowing we never use parabens.</p>"
+            "category": "Продукти",
+            "question": "Продуктите ви без парабени ли са?",
+            "answer": "<p>Разбира се! Само най-доброто за нашите четириноги любимци! Пазарувайте спокойно – никога не използваме парабени.</p>"
           }
         },
         "products_sulphates": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Are your pet shampoos sulphate-free?",
-            "answer": "<p>Shipping fees are non-refundable, and the customer is responsible for the return shipping costs.</p>"
+            "category": "Продукти",
+            "question": "Шампоаните ви за домашни любимци без сулфати ли са?",
+            "answer": "<p>Разходите за доставка не се възстановяват, а разходите за връщане са за сметка на клиента.</p>"
           }
         },
         "products_chemicals": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Do any of your products contain harmful chemicals?",
-            "answer": "<p>No. We only use pet-friendly ingredients!</p>"
+            "category": "Продукти",
+            "question": "Съдържа ли някой от продуктите ви вредни химикали?",
+            "answer": "<p>Не. Използваме само съставки, съобразени с домашните любимци!</p>"
           }
         },
         "products_vets": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Are your products recommended by vets?",
-            "answer": "<p>Yes, we work closely with reputable vets to ensure that our products meet the rigid standards of pet health professionals. Shop with confidence!</p>"
+            "category": "Продукти",
+            "question": "Продуктите ви препоръчани ли са от ветеринарни лекари?",
+            "answer": "<p>Да, работим в тясно сътрудничество с утвърдени ветеринарни лекари, за да гарантираме, че продуктите ни отговарят на строгите изисквания на специалистите по здравето на домашните любимци. Пазарувайте с увереност!</p>"
           }
         },
         "products_safe": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Are the ingredients in your products considered pet safe?",
-            "answer": "<p>While highly qualified veterinarians recommend all ingredients in our formulas, we cannot legally state that they’re 100% safe, as some pets may have certain medical conditions or allergies that could cause interactions. Please consult with a vet if you’re not sure if a product is safe for your prince or princess.</p>"
+            "category": "Продукти",
+            "question": "Безопасни ли са съставките в продуктите ви за домашните любимци?",
+            "answer": "<p>Всички съставки във формулите ни са препоръчани от висококвалифицирани ветеринарни лекари. Въпреки това по закон не можем да заявим, че са 100% безопасни, тъй като някои любимци може да имат заболявания или алергии, които да доведат до нежелани реакции. Ако не сте сигурни дали даден продукт е подходящ за вашия принц или принцеса, консултирайте се с ветеринарен лекар.</p>"
           }
         },
         "products_coat": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "Do you have a shampoo for my pet’s coat type?",
-            "answer": "<p>Most likely! We offer a comprehensive line of <a href=\"/collections/pet-shampoos-conditioners\">shampoos and conditioners</a> that address the unique needs of all different coat types, including single, double, short, long, wavy, dark, light, and curly.</p>"
+            "category": "Продукти",
+            "question": "Имате ли шампоан за типа козина на моя любимец?",
+            "answer": "<p>Най-вероятно да! Предлагаме богата гама шампоани и балсами, съобразени с нуждите на различните типове козина – еднослойна, двойна, къса, дълга, вълниста, тъмна, светла и къдрава.</p>"
           }
         },
         "products_ingredients": {
           "type": "question",
           "settings": {
-            "category": "Products",
-            "question": "What types of ingredients are in your products?",
-            "answer": "<p>Only the finest! Formulas vary depending on the product, but some of the luxurious ingredients we use include argan oil, macadamia oil, keratin, silk protein, and hyaluronic acid.</p>"
+            "category": "Продукти",
+            "question": "Какви съставки използвате в продуктите си?",
+            "answer": "<p>Само най-добрите! Формулите се различават според продукта, но сред висококачествените съставки, които използваме, са арганово масло, масло от макадамия, кератин, копринен протеин и хиалуронова киселина.</p>"
           }
         }
       },
@@ -159,8 +159,8 @@
         "products_ingredients"
       ],
       "settings": {
-        "heading": "Frequently Asked\nQuestions.",
-        "text": "Everything you need to know about ordering, shipping, returns and our products.",
+        "heading": "Често задавани\nвъпроси.",
+        "text": "Всичко, което трябва да знаете за поръчките, доставката, връщането и нашите продукти.",
         "button_label": "",
         "button_link": "",
         "open_first": false

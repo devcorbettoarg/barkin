@@ -11,7 +11,6 @@
   "sections": {
     "barkin_hero_qDHxdw": {
       "type": "barkin-hero",
-      "disabled": true,
       "settings": {
         "figma_node": "20:1774",
         "image": "shopify://shop_images/General_Fill_Image_Section.jpg",
@@ -30,6 +29,7 @@
     },
     "barkin_hero_MiRtqW": {
       "type": "barkin-hero",
+      "disabled": true,
       "name": "Barkin hero - BFCM",
       "settings": {
         "figma_node": "20:1774",
@@ -177,6 +177,7 @@
         "product_5",
         "product_6"
       ],
+      "disabled": true,
       "settings": {
         "heading": "Targeted Sets",
         "text": "Every coat has its own story, so we’ve paired our favourite formulas into complete routines, from detangling and deshedding to sensitive skin, new puppies and kittens, and those muddy in-between days. Each set brings together products designed to work as a team, at a better price than buying them separately – the simplest way to give your pet the royal treatment.",
@@ -259,7 +260,6 @@
         "product_JjnwiW",
         "product_8EkMeq"
       ],
-      "disabled": true,
       "settings": {
         "heading": "Our Best Selling Products.",
         "text": "Choosing the right shampoo for your dog’s coat type is essential to maintain both the health of their skin and the condition of their coat, while also making your life easier. Different coats—whether double, single, curly, or short—have unique needs in terms of hydration, cleansing, and protection.",

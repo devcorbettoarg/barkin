@@ -1,27 +1,91 @@
-<section class="barkin-section barkin-faq" data-node-id="20:1769">
-  <div class="barkin-shell barkin-faq__layout">
-    <div class="barkin-faq__intro">
-      <h2 class="barkin-title">{{ section.settings.heading | newline_to_br }}</h2>
-      <p class="barkin-copy">{{ section.settings.text }}</p>
-      {% if section.settings.button_label != blank %}
-        <a class="barkin-button barkin-button--outline" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
-      {% endif %}
-    </div>
-    <div class="barkin-faq__items">
-      {% assign previous_category = blank %}
-      {% for block in section.blocks %}
-        {% if block.settings.category != blank and block.settings.category != previous_category %}
-          <h3 class="barkin-faq__category">{{ block.settings.category }}</h3>
-          {% assign previous_category = block.settings.category %}
+{%- liquid
+  assign show_section = true
+
+  if request.page_type == 'product' and section.settings.hide_empty_pdp
+    assign metafield_parts = section.settings.pdp_metafield | strip | split: '.'
+    assign metafield_namespace = metafield_parts | first
+    assign metafield_key = metafield_parts | last
+    assign faq_metafield = product.metafields[metafield_namespace][metafield_key]
+
+    if faq_metafield.value == blank
+      assign show_section = false
+    endif
+
+  elsif request.page_type == 'collection' and section.settings.hide_empty_plp
+    assign metafield_parts = section.settings.plp_metafield | strip | split: '.'
+    assign metafield_namespace = metafield_parts | first
+    assign metafield_key = metafield_parts | last
+    assign faq_metafield = collection.metafields[metafield_namespace][metafield_key]
+
+    if faq_metafield.value == blank
+      assign show_section = false
+    endif
+  endif
+-%}
+
+{% if show_section %}
+  <section class="barkin-section barkin-faq" data-node-id="20:1769">
+    <div class="barkin-shell barkin-faq__layout">
+      <div class="barkin-faq__intro">
+        <h2 class="barkin-title">
+          {{ section.settings.heading | newline_to_br }}
+        </h2>
+
+        <p class="barkin-copy">
+          {{ section.settings.text }}
+        </p>
+
+        {% if section.settings.button_label != blank %}
+          <a
+            class="barkin-button barkin-button--outline"
+            href="{{ section.settings.button_link }}"
+          >
+            {{ section.settings.button_label }}
+          </a>
         {% endif %}
-        <details name="BarkinFaq-{{ section.id }}" {% if forloop.first and section.settings.open_first %}open{% endif %} {{ block.shopify_attributes }}>
-          <summary><span class="barkin-card-title">{{ block.settings.question }}</span></summary>
-          <div class="barkin-faq__answer rte">{{ block.settings.answer }}</div>
-        </details>
-      {% endfor %}
+      </div>
+
+      <div class="barkin-faq__items">
+        {% assign previous_category = blank %}
+
+        {% for block in section.blocks %}
+          {% if block.settings.category != blank and block.settings.category != previous_category %}
+            <h3 class="barkin-faq__category">
+              {{ block.settings.category }}
+            </h3>
+
+            {% assign previous_category = block.settings.category %}
+          {% endif %}
+
+          <details
+            name="BarkinFaq-{{ section.id }}"
+            {% if forloop.first and section.settings.open_first %}
+              open
+            {% endif %}
+            {{ block.shopify_attributes }}
+          >
+            <summary>
+              <span class="barkin-card-title">
+                {{ block.settings.question }}
+              </span>
+            </summary>
+
+            <div class="barkin-faq__answer rte">
+              {{ block.settings.answer }}
+            </div>
+          </details>
+        {% endfor %}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+{% else %}
+  {% style %}
+    #shopify-section-{{ section.id }} {
+      display: none !important;
+    }
+  {% endstyle %}
+{% endif %}
 
 {% schema %}
 {
@@ -30,20 +94,95 @@
   "class": "section",
   "max_blocks": 30,
   "settings": [
-    { "type": "textarea", "id": "heading", "label": "Heading", "default": "Frequently Asked\nQuestions." },
-    { "type": "textarea", "id": "text", "label": "Text", "default": "Everything you need to choose and use the best care for your pet." },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "See Full FAQ" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "checkbox", "id": "open_first", "label": "Open first question", "default": true }
+    {
+      "type": "header",
+      "content": "Section visibility"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_empty_pdp",
+      "label": "PDP – Hide if metafield is empty",
+      "default": false,
+      "info": "Only applies to product pages."
+    },
+    {
+      "type": "text",
+      "id": "pdp_metafield",
+      "label": "PDP metafield",
+      "default": "custom.faq",
+      "info": "Enter the product metafield namespace and key."
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_empty_plp",
+      "label": "PLP – Hide if metafield is empty",
+      "default": false,
+      "info": "Only applies to collection pages."
+    },
+    {
+      "type": "text",
+      "id": "plp_metafield",
+      "label": "PLP metafield",
+      "default": "custom.faq",
+      "info": "Enter the collection metafield namespace and key."
+    },
+    {
+      "type": "header",
+      "content": "FAQ content"
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Frequently Asked\nQuestions."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Everything you need to choose and use the best care for your pet."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "See Full FAQ"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "open_first",
+      "label": "Open first question",
+      "default": true
+    }
   ],
   "blocks": [
     {
       "type": "question",
       "name": "Question",
       "settings": [
-        { "type": "text", "id": "category", "label": "Category", "info": "Shown when it changes from the previous question." },
-        { "type": "text", "id": "question", "label": "Question", "default": "What makes Barkin & Meowson different?" },
-        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>We combine premium-grade ingredients, thoughtful formulas and a pet-first approach to everyday care.</p>" }
+        {
+          "type": "text",
+          "id": "category",
+          "label": "Category",
+          "info": "Shown when it changes from the previous question."
+        },
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "What makes Barkin & Meowson different?"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>We combine premium-grade ingredients, thoughtful formulas and a pet-first approach to everyday care.</p>"
+        }
       ]
     }
   ],
@@ -51,11 +190,33 @@
     {
       "name": "Barkin FAQ",
       "blocks": [
-        { "type": "question" },
-        { "type": "question", "settings": { "question": "Are the products cruelty free?" } },
-        { "type": "question", "settings": { "question": "How do I choose the right routine?" } },
-        { "type": "question", "settings": { "question": "Can I build a custom bundle?" } },
-        { "type": "question", "settings": { "question": "When will my order arrive?" } }
+        {
+          "type": "question"
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Are the products cruelty free?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How do I choose the right routine?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I build a custom bundle?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "When will my order arrive?"
+          }
+        }
       ]
     }
   ]

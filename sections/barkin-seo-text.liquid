@@ -1,15 +1,23 @@
 {%- liquid
   assign show_section = true
-  assign seo_text = section.settings.text | strip_html | strip
 
-  if section.settings.is_pdp or section.settings.is_plp
-    if seo_text == blank
+  if section.settings.is_pdp
+    assign metafield_value = product.metafields.custom.title_h2.value | strip
+
+    if metafield_value == blank
+      assign show_section = false
+    endif
+
+  elsif section.settings.is_plp
+    assign metafield_value = collection.metafields.custom.title_h2.value | strip
+
+    if metafield_value == blank
       assign show_section = false
     endif
   endif
 -%}
 
-{% if show_section or request.design_mode %}
+{% if show_section %}
 
   <section class="barkin-section barkin-showcase">
     <div class="barkin-centered-intro barkin-centered-intro--mobile-{{ section.settings.mobile_text_alignment }}">
@@ -27,7 +35,10 @@
       {% endif %}
 
       {% if section.settings.button_label != blank %}
-        <a class="barkin-button barkin-button--outline" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">
+        <a
+          class="barkin-button barkin-button--outline"
+          href="{{ section.settings.button_link | default: routes.all_products_collection_url }}"
+        >
           {{ section.settings.button_label }}
         </a>
       {% endif %}
@@ -55,13 +66,15 @@
       "type": "checkbox",
       "id": "is_pdp",
       "label": "Is PDP",
-      "default": false
+      "default": false,
+      "info": "Show only if product metafield custom.title_h2 has content."
     },
     {
       "type": "checkbox",
       "id": "is_plp",
       "label": "Is PLP",
-      "default": false
+      "default": false,
+      "info": "Show only if collection metafield custom.title_h2 has content."
     },
     {
       "type": "text",

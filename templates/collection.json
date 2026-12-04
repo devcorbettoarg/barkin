@@ -134,6 +134,7 @@
           "repeater": "{{ collection.metafields.custom.faqs.value }}",
           "settings": {
             "category": "{{ block.repeater.question.value }}",
+            "question": "What makes Barkin & Meowson different?",
             "answer": "{{ block.repeater.answer | metafield_tag }}"
           }
         }
@@ -142,6 +143,10 @@
         "question_Dxgrbn"
       ],
       "settings": {
+        "hide_empty_pdp": false,
+        "pdp_metafield": "custom.faq",
+        "hide_empty_plp": true,
+        "plp_metafield": "custom.faq",
         "heading": "Frequently Asked\nQuestions.",
         "text": "Everything you need to choose and use the best care for your pet.",
         "button_label": "See Full FAQ",

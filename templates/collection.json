@@ -125,12 +125,36 @@
         "mobile_only": false,
         "desktop_only": false
       }
+    },
+    "barkin_faq_gJGtan": {
+      "type": "barkin-faq",
+      "blocks": {
+        "question_Dxgrbn": {
+          "type": "question",
+          "repeater": "{{ collection.metafields.custom.faqs.value }}",
+          "settings": {
+            "category": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "question_Dxgrbn"
+      ],
+      "settings": {
+        "heading": "Frequently Asked\nQuestions.",
+        "text": "Everything you need to choose and use the best care for your pet.",
+        "button_label": "See Full FAQ",
+        "button_link": "",
+        "open_first": true
+      }
     }
   },
   "order": [
     "barkin_hero",
     "product-grid",
     "barkin_bundle",
-    "barkin_quiz"
+    "barkin_quiz",
+    "barkin_faq_gJGtan"
   ]
 }

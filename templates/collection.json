@@ -126,6 +126,88 @@
         "desktop_only": false
       }
     },
+    "barkin_product_showcase_xQeFNx": {
+      "type": "barkin-product-showcase",
+      "blocks": {
+        "product_wikLjM": {
+          "type": "product",
+          "settings": {
+            "product": "cat-dog-detangling-spray",
+            "fallback_asset": "product-black.webp",
+            "title": "Gentle Care Shampoo",
+            "price": "$19.95",
+            "link": ""
+          }
+        },
+        "product_ngcKaR": {
+          "type": "product",
+          "settings": {
+            "product": "universal-2-in-1-pet-shampoo-conditioner",
+            "fallback_asset": "product-white.webp",
+            "title": "Moisturising Conditioner",
+            "price": "$19.95",
+            "link": ""
+          }
+        },
+        "product_mrHyzH": {
+          "type": "product",
+          "settings": {
+            "product": "flea-tick-shampoo-dogs-cats",
+            "fallback_asset": "product-spray.webp",
+            "title": "Daily Care Spray",
+            "price": "$19.95",
+            "link": ""
+          }
+        },
+        "product_kJ7UAH": {
+          "type": "product",
+          "settings": {
+            "product": "chlorhexidine-shampoo-dog-cat",
+            "fallback_asset": "product-dental.webp",
+            "title": "Dental Essentials",
+            "price": "$19.95",
+            "link": ""
+          }
+        },
+        "product_azUnEM": {
+          "type": "product",
+          "settings": {
+            "product": "chlorhexidine-spray-dog-cat",
+            "fallback_asset": "product-black.webp",
+            "title": "Gentle Care Shampoo",
+            "price": "$19.95",
+            "link": ""
+          }
+        },
+        "product_BNffRx": {
+          "type": "product",
+          "settings": {
+            "product": "flea-tick-shampoo-dogs-cats",
+            "fallback_asset": "product-white.webp",
+            "title": "Moisturising Conditioner",
+            "price": "$19.95",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_wikLjM",
+        "product_ngcKaR",
+        "product_mrHyzH",
+        "product_kJ7UAH",
+        "product_azUnEM",
+        "product_BNffRx"
+      ],
+      "settings": {
+        "heading": "Our Best Selling Products.",
+        "text": "Choosing the right shampoo for your dog’s coat type is essential to maintain both the health of their skin and the condition of their coat, while also making your life easier. Different coats—whether double, single, curly, or short—have unique needs in terms of hydration, cleansing, and protection.",
+        "mobile_text_alignment": "left",
+        "button_label": "",
+        "button_link": "shopify://collections/best-sellers",
+        "carousel_label": "",
+        "pagination_label": ""
+      }
+    },
     "barkin_faq_gJGtan": {
       "type": "barkin-faq",
       "blocks": {
@@ -160,6 +242,7 @@
     "product-grid",
     "barkin_bundle",
     "barkin_quiz",
+    "barkin_product_showcase_xQeFNx",
     "barkin_faq_gJGtan"
   ]
 }

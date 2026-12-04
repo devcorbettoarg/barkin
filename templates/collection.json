@@ -133,8 +133,8 @@
           "type": "question",
           "repeater": "{{ collection.metafields.custom.faqs.value }}",
           "settings": {
-            "category": "{{ block.repeater.question.value }}",
-            "question": "What makes Barkin & Meowson different?",
+            "category": "",
+            "question": "{{ block.repeater.question.value }}",
             "answer": "{{ block.repeater.answer | metafield_tag }}"
           }
         }

@@ -14,11 +14,17 @@
   <section class="barkin-section barkin-coats">
   <div class="barkin-centered-intro">
     <h2 class="barkin-title">
+     {% if product.metafields.custom.title_for_this_product_is_for %}
+      {{ 
+        product.metadfields.custom.title_for_this_product_is_for 
+       }}
+      {% else %}
       {%- if section.settings.product_heading != blank -%}
         {{- section.settings.product_heading | escape -}}
       {%- else -%}
         {{- section.settings.heading | escape | newline_to_br -}}
       {%- endif -%}
+           {%- endif -%}
     </h2>
     <div class="barkin-copy">
       {%- if section.settings.product_text != blank -%}

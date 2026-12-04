@@ -1,36 +1,16 @@
 {%- liquid
   assign show_section = true
+  assign seo_text = section.settings.text | strip_html | strip
 
-  case request.page_type
-    when 'product'
-      assign metafield_parts = section.settings.pdp_metafield | strip | split: '.'
-      assign metafield_namespace = metafield_parts | first
-      assign metafield_key = metafield_parts | last
-      assign seo_metafield = product.metafields[metafield_namespace][metafield_key]
-      assign metafield_content = seo_metafield.value | strip
-
-      if metafield_content == blank
-        assign show_section = false
-      endif
-
-    when 'collection'
-      assign metafield_parts = section.settings.plp_metafield | strip | split: '.'
-      assign metafield_namespace = metafield_parts | first
-      assign metafield_key = metafield_parts | last
-      assign seo_metafield = collection.metafields[metafield_namespace][metafield_key]
-      assign metafield_content = seo_metafield.value | strip
-
-      if metafield_content == blank
-        assign show_section = false
-      endif
-  endcase
-
-  if request.design_mode
-    assign show_section = true
+  if section.settings.is_pdp or section.settings.is_plp
+    if seo_text == blank
+      assign show_section = false
+    endif
   endif
 -%}
 
-{% if show_section %}
+{% if show_section or request.design_mode %}
+
   <section class="barkin-section barkin-showcase">
     <div class="barkin-centered-intro barkin-centered-intro--mobile-{{ section.settings.mobile_text_alignment }}">
 
@@ -47,22 +27,22 @@
       {% endif %}
 
       {% if section.settings.button_label != blank %}
-        <a
-          class="barkin-button barkin-button--outline"
-          href="{{ section.settings.button_link | default: routes.all_products_collection_url }}"
-        >
+        <a class="barkin-button barkin-button--outline" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">
           {{ section.settings.button_label }}
         </a>
       {% endif %}
 
     </div>
   </section>
+
 {% else %}
+
   {% style %}
     #shopify-section-{{ section.id }} {
       display: none !important;
     }
   {% endstyle %}
+
 {% endif %}
 
 {% schema %}
@@ -72,26 +52,16 @@
   "class": "section",
   "settings": [
     {
-      "type": "header",
-      "content": "Metafield visibility"
+      "type": "checkbox",
+      "id": "is_pdp",
+      "label": "Is PDP",
+      "default": false
     },
     {
-      "type": "text",
-      "id": "pdp_metafield",
-      "label": "PDP text metafield",
-      "default": "custom.seo_text",
-      "info": "Hide this section on product pages when this metafield is empty."
-    },
-    {
-      "type": "text",
-      "id": "plp_metafield",
-      "label": "PLP text metafield",
-      "default": "custom.seo_text",
-      "info": "Hide this section on collection pages when this metafield is empty."
-    },
-    {
-      "type": "header",
-      "content": "Section content"
+      "type": "checkbox",
+      "id": "is_plp",
+      "label": "Is PLP",
+      "default": false
     },
     {
       "type": "text",
@@ -110,18 +80,9 @@
       "label": "Mobile text alignment",
       "default": "left",
       "options": [
-        {
-          "value": "left",
-          "label": "Left"
-        },
-        {
-          "value": "center",
-          "label": "Center"
-        },
-        {
-          "value": "right",
-          "label": "Right"
-        }
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "right", "label": "Right" }
       ]
     },
     {

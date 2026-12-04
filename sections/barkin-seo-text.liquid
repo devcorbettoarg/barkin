@@ -1,26 +1,104 @@
+{%- liquid
+  assign show_section = true
 
+  case request.page_type
+    when 'product'
+      assign metafield_parts = section.settings.pdp_metafield | strip | split: '.'
+      assign metafield_namespace = metafield_parts | first
+      assign metafield_key = metafield_parts | last
+      assign seo_metafield = product.metafields[metafield_namespace][metafield_key]
+      assign metafield_content = seo_metafield.value | strip
 
-<section class="barkin-section barkin-showcase">
-  <div class="barkin-centered-intro barkin-centered-intro--mobile-{{ section.settings.mobile_text_alignment }}">
-    <h2 class="barkin-title">{{ section.settings.heading | newline_to_br }}</h2>
-    <div class="barkin-copy">{{ section.settings.text }}</div>
-    {% if section.settings.button_label != blank %}
-      <a class="barkin-button barkin-button--outline" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">
-        {{ section.settings.button_label }}
-      </a>
-    {% endif %}
-  </div>
+      if metafield_content == blank
+        assign show_section = false
+      endif
 
- 
-</section>
+    when 'collection'
+      assign metafield_parts = section.settings.plp_metafield | strip | split: '.'
+      assign metafield_namespace = metafield_parts | first
+      assign metafield_key = metafield_parts | last
+      assign seo_metafield = collection.metafields[metafield_namespace][metafield_key]
+      assign metafield_content = seo_metafield.value | strip
+
+      if metafield_content == blank
+        assign show_section = false
+      endif
+  endcase
+
+  if request.design_mode
+    assign show_section = true
+  endif
+-%}
+
+{% if show_section %}
+  <section class="barkin-section barkin-showcase">
+    <div class="barkin-centered-intro barkin-centered-intro--mobile-{{ section.settings.mobile_text_alignment }}">
+
+      {% if section.settings.heading != blank %}
+        <h2 class="barkin-title">
+          {{ section.settings.heading | newline_to_br }}
+        </h2>
+      {% endif %}
+
+      {% if section.settings.text != blank %}
+        <div class="barkin-copy">
+          {{ section.settings.text }}
+        </div>
+      {% endif %}
+
+      {% if section.settings.button_label != blank %}
+        <a
+          class="barkin-button barkin-button--outline"
+          href="{{ section.settings.button_link | default: routes.all_products_collection_url }}"
+        >
+          {{ section.settings.button_label }}
+        </a>
+      {% endif %}
+
+    </div>
+  </section>
+{% else %}
+  {% style %}
+    #shopify-section-{{ section.id }} {
+      display: none !important;
+    }
+  {% endstyle %}
+{% endif %}
 
 {% schema %}
 {
-  "name": "Barkin Text seo",
+  "name": "Barkin Text SEO",
   "tag": "section",
   "class": "section",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Our Best Selling\nPremium Products." },
+    {
+      "type": "header",
+      "content": "Metafield visibility"
+    },
+    {
+      "type": "text",
+      "id": "pdp_metafield",
+      "label": "PDP text metafield",
+      "default": "custom.seo_text",
+      "info": "Hide this section on product pages when this metafield is empty."
+    },
+    {
+      "type": "text",
+      "id": "plp_metafield",
+      "label": "PLP text metafield",
+      "default": "custom.seo_text",
+      "info": "Hide this section on collection pages when this metafield is empty."
+    },
+    {
+      "type": "header",
+      "content": "Section content"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Our Best Selling\nPremium Products."
+    },
     {
       "type": "richtext",
       "id": "text",
@@ -32,17 +110,35 @@
       "label": "Mobile text alignment",
       "default": "left",
       "options": [
-        { "value": "left", "label": "Left" },
-        { "value": "center", "label": "Center" },
-        { "value": "right", "label": "Right" }
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
       ]
     },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop All Products" },
-    { "type": "url", "id": "button_link", "label": "Button link" }
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Shop All Products"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    }
   ],
   "presets": [
     {
-      "name": "Barkin text seo"
+      "name": "Barkin Text SEO"
     }
   ]
 }

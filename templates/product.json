@@ -417,6 +417,19 @@
         "article_label": "Read Article"
       }
     },
+    "barkin_seo_text_XNp4XT": {
+      "type": "barkin-seo-text",
+      "name": "Barkin text seo",
+      "settings": {
+        "is_pdp": true,
+        "is_plp": false,
+        "heading": "{{ product.metafields.custom.title_h2.value }}",
+        "text": "{{ product.metafields.custom.text_seo | metafield_tag }}",
+        "mobile_text_alignment": "left",
+        "button_label": "",
+        "button_link": ""
+      }
+    },
     "barkin_faq_ApTJnk": {
       "type": "barkin-faq",
       "blocks": {
@@ -457,6 +470,7 @@
     "178881270223fbf85e",
     "related-products",
     "barkin_blog",
+    "barkin_seo_text_XNp4XT",
     "barkin_faq_ApTJnk"
   ]
 }

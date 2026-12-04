@@ -126,37 +126,6 @@
         "desktop_only": false
       }
     },
-    "rich_text_3MThgD": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_dYea9G": {
-          "type": "heading",
-          "settings": {
-            "heading": "Talk about your brand",
-            "heading_size": "h1"
-          }
-        },
-        "text_ernEFi": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_dYea9G",
-        "text_ernEFi"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "barkin_faq_gJGtan": {
       "type": "barkin-faq",
       "blocks": {
@@ -191,7 +160,6 @@
     "product-grid",
     "barkin_bundle",
     "barkin_quiz",
-    "rich_text_3MThgD",
     "barkin_faq_gJGtan"
   ]
 }

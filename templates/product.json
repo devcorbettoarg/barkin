@@ -422,7 +422,7 @@
       "blocks": {
         "question_j8JiQX": {
           "type": "question",
-          "repeater": "{{ collection.metafields.custom.faqs.value }}",
+          "repeater": "{{ product.metafields.custom.faqs.value }}",
           "settings": {
             "category": "",
             "question": "{{ block.repeater.question.value }}",

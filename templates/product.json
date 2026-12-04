@@ -416,6 +416,34 @@
         "button_label": "View Full Blog",
         "article_label": "Read Article"
       }
+    },
+    "barkin_faq_ApTJnk": {
+      "type": "barkin-faq",
+      "blocks": {
+        "question_j8JiQX": {
+          "type": "question",
+          "repeater": "{{ collection.metafields.custom.faqs.value }}",
+          "settings": {
+            "category": "",
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "question_j8JiQX"
+      ],
+      "settings": {
+        "hide_empty_pdp": true,
+        "pdp_metafield": "custom.faqs",
+        "hide_empty_plp": false,
+        "plp_metafield": "custom.faqs",
+        "heading": "Frequently Asked\nQuestions.",
+        "text": "Everything you need to choose and use the best care for your pet.",
+        "button_label": "See Full FAQ",
+        "button_link": "",
+        "open_first": true
+      }
     }
   },
   "order": [
@@ -428,6 +456,7 @@
     "barkin_review",
     "178881270223fbf85e",
     "related-products",
-    "barkin_blog"
+    "barkin_blog",
+    "barkin_faq_ApTJnk"
   ]
 }

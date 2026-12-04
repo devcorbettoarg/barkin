@@ -130,8 +130,8 @@
       "type": "barkin-seo-text",
       "name": "Barkin text seo",
       "settings": {
-        "pdp_metafield": "custom.title_h2",
-        "plp_metafield": "custom.title_h2",
+        "is_pdp": false,
+        "is_plp": true,
         "heading": "{{ collection.metafields.custom.title_h2.value }}",
         "text": "{{ collection.metafields.custom.text_seo | metafield_tag }}",
         "mobile_text_alignment": "left",

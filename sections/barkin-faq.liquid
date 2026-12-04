@@ -50,9 +50,7 @@
 
         {% for block in section.blocks %}
           {% if block.settings.category != blank and block.settings.category != previous_category %}
-            <h3 class="barkin-faq__category">
-              {{ block.settings.category }}
-            </h3>
+      
 
             {% assign previous_category = block.settings.category %}
           {% endif %}

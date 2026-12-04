@@ -130,13 +130,11 @@
       "type": "barkin-seo-text",
       "name": "Barkin text seo",
       "settings": {
-        "heading": "",
-        "text": "",
+        "heading": "{{ collection.metafields.custom.title_h2.value }}",
+        "text": "{{ collection.metafields.custom.text_seo | metafield_tag }}",
         "mobile_text_alignment": "left",
         "button_label": "",
-        "button_link": "",
-        "carousel_label": "",
-        "pagination_label": "Choose carousel position"
+        "button_link": ""
       }
     },
     "barkin_faq_gJGtan": {

@@ -49,12 +49,7 @@
         {% assign previous_category = blank %}
 
         {% for block in section.blocks %}
-          {% if block.settings.category != blank and block.settings.category != previous_category %}
-      
-
-            {% assign previous_category = block.settings.category %}
-          {% endif %}
-
+       
           <details
             name="BarkinFaq-{{ section.id }}"
             {% if forloop.first and section.settings.open_first %}

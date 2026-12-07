@@ -289,7 +289,7 @@
       ],
       "settings": {
         "product_heading": "{{ product.metafields.custom.coatst.value }}",
-        "product_text": "{{ product.metafields.custom.coats_text | metafield_tag }}",
+        "product_text": "",
         "heading": "This Product Is For:",
         "text": "",
         "carousel_label": "Suitable pet coat types",

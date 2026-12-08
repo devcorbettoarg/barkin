@@ -47,6 +47,19 @@
         "padding_bottom": 36
       }
     },
+    "barkin_seo_text_ybGHRt": {
+      "type": "barkin-seo-text",
+      "name": "Barkin text seo",
+      "settings": {
+        "is_pdp": false,
+        "is_plp": true,
+        "heading": "{{ collection.metafields.custom.title_h2.value }}",
+        "text": "{{ collection.metafields.custom.text_seo | metafield_tag }}",
+        "mobile_text_alignment": "left",
+        "button_label": "",
+        "button_link": ""
+      }
+    },
     "barkin_bundle": {
       "type": "barkin-bundle-builder",
       "blocks": {
@@ -126,19 +139,6 @@
         "desktop_only": false
       }
     },
-    "barkin_seo_text_ybGHRt": {
-      "type": "barkin-seo-text",
-      "name": "Barkin text seo",
-      "settings": {
-        "is_pdp": false,
-        "is_plp": true,
-        "heading": "{{ collection.metafields.custom.title_h2.value }}",
-        "text": "{{ collection.metafields.custom.text_seo | metafield_tag }}",
-        "mobile_text_alignment": "left",
-        "button_label": "",
-        "button_link": ""
-      }
-    },
     "barkin_faq_gJGtan": {
       "type": "barkin-faq",
       "blocks": {
@@ -171,9 +171,9 @@
   "order": [
     "barkin_hero",
     "product-grid",
+    "barkin_seo_text_ybGHRt",
     "barkin_bundle",
     "barkin_quiz",
-    "barkin_seo_text_ybGHRt",
     "barkin_faq_gJGtan"
   ]
 }

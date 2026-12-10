@@ -1,17 +1,48 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "crufts-2027-competition",
-      "settings": {},
       "blocks": {
-        "goodie_bag": {
+        "accordion_EKAtdn": {
           "type": "accordion",
-          "settings": {}
+          "settings": {
+            "heading": "What's in the goodie bag",
+            "content": "<p>Limited Edition Tote Bag · 2 in 1 Shampoo &amp; Conditioner · Protecting Nose &amp; Paw Balm · MedExpert Hypoallergenic No Rinse Cleansing Spray · MedExpert Hypoallergenic Pet Grooming Wipes (60 pcs) · Limited Edition Tennis Ball · Limited Edition Travel Bag</p>",
+            "open_by_default": true
+          }
         }
       },
       "block_order": [
-        "goodie_bag"
-      ]
+        "accordion_EKAtdn"
+      ],
+      "settings": {
+        "crufts_logo_alt": "Crufts Royal Kennel Club",
+        "barkin_logo_alt": "Barkin & Meowson",
+        "banner_text": "Official supporter of Crufts 2027",
+        "heading": "Win Tickets To Crufts 2027 This Christmas!",
+        "intro": "Tell us your favourite Christmas memory with your dog for a chance to win.",
+        "prize_1_label": "1st prize (1 winner):",
+        "prize_1_text": "2 Best in Show Final tickets* + Anniversary Goodie Bag (RRP £100)",
+        "prize_2_label": "2nd prize (2 winners):",
+        "prize_2_text": "2 Day tickets* + Anniversary Goodie Bag (RRP £100)",
+        "prize_3_label": "3rd prize (3 winners):",
+        "prize_3_text": "2 Day tickets* + £50 Barkin & Meowson voucher",
+        "entry_heading": "To enter",
+        "entry_step_1": "1. Follow @crufts and @barkin_and_meowson on Instagram or Facebook",
+        "entry_step_2": "2. Fill in the form",
+        "bonus_entry": "Bonus entry: share a Christmas photo of your dog on your stories and tag us both",
+        "fine_print": "Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets valid 7 March 2027 only; Day tickets valid any one day, 4–7 March 2027.",
+        "klaviyo_form_id": ""
+      }
     }
   },
   "order": [

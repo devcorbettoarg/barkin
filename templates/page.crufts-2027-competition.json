@@ -2,8 +2,19 @@
   "sections": {
     "main": {
       "type": "crufts-2027-competition",
-      "settings": {}
+      "settings": {},
+      "blocks": {
+        "goodie_bag": {
+          "type": "accordion",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "goodie_bag"
+      ]
     }
   },
-  "order": ["main"]
+  "order": [
+    "main"
+  ]
 }

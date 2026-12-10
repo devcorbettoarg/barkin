@@ -3,29 +3,26 @@
 <section class="crufts-competition">
   <div class="crufts-competition__banner">
     <div class="crufts-competition__logos">
-      <img class="crufts-competition__crufts-logo" src="{{ 'crufts-2027-logo.png' | asset_url }}" alt="Crufts Royal Kennel Club" width="1794" height="1124">
-      <img class="crufts-competition__barkin-logo" src="{{ 'crufts-barkin-logo.png' | asset_url }}" alt="Barkin &amp; Meowson" width="360" height="391">
+      <img class="crufts-competition__crufts-logo" src="{{ 'crufts-2027-logo.png' | asset_url }}" alt="{{ section.settings.crufts_logo_alt | escape }}" width="1794" height="1124">
+      <img class="crufts-competition__barkin-logo" src="{{ 'crufts-barkin-logo.png' | asset_url }}" alt="{{ section.settings.barkin_logo_alt | escape }}" width="360" height="391">
     </div>
-    <p>Official supporter of Crufts 2027</p>
+    <p>{{ section.settings.banner_text | escape }}</p>
   </div>
 
   <div class="crufts-competition__content">
     <div class="crufts-competition__grid">
       <div class="crufts-competition__details">
-        <h1>Win Tickets To Crufts 2027 This Christmas!</h1>
-        <p class="crufts-competition__intro">Tell us your favourite Christmas memory with your dog for a chance to win.</p>
+        <h1>{{ section.settings.heading | escape }}</h1>
+        <p class="crufts-competition__intro">{{ section.settings.intro | escape }}</p>
         <div class="crufts-competition__prizes">
-          <p><strong>1st prize (1 winner):</strong> 2 Best in Show Final tickets* + Anniversary Goodie Bag (RRP £100)</p>
-          <p><strong>2nd prize (2 winners):</strong> 2 Day tickets* + Anniversary Goodie Bag (RRP £100)</p>
-          <p><strong>3rd prize (3 winners):</strong> 2 Day tickets* + £50 Barkin &amp; Meowson voucher</p>
+          {{ section.settings.prizes }}
         </div>
         <div class="crufts-competition__entry">
-          <h2>To enter</h2>
-          <p>1. Follow @crufts and @barkin_and_meowson on Instagram or Facebook</p>
-          <p>2. Fill in the form</p>
-          <p class="crufts-competition__muted">Bonus entry: share a Christmas photo of your dog on your stories and tag us both</p>
+          <h2>{{ section.settings.entry_heading | escape }}</h2>
+          {{ section.settings.entry_steps }}
+          <p class="crufts-competition__muted">{{ section.settings.bonus_entry | escape }}</p>
         </div>
-        <p class="crufts-competition__fine-print">Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets valid 7 March 2027 only; Day tickets valid any one day, 4–7 March 2027.</p>
+        <p class="crufts-competition__fine-print">{{ section.settings.fine_print | escape }}</p>
       </div>
       <div class="crufts-competition__form">
         {%- if section.settings.klaviyo_form_id != blank -%}
@@ -35,10 +32,12 @@
         {%- endif -%}
       </div>
     </div>
-    <details class="crufts-competition__goodie" open>
-      <summary>What's in the goodie bag <span aria-hidden="true"></span></summary>
-      <p>Limited Edition Tote Bag · 2 in 1 Shampoo &amp; Conditioner · Protecting Nose &amp; Paw Balm · MedExpert Hypoallergenic No Rinse Cleansing Spray · MedExpert Hypoallergenic Pet Grooming Wipes (60 pcs) · Limited Edition Tennis Ball · Limited Edition Travel Bag</p>
-    </details>
+    {%- for block in section.blocks -%}
+      <details class="crufts-competition__goodie" {% if block.settings.open_by_default %}open{% endif %} {{ block.shopify_attributes }}>
+        <summary>{{ block.settings.heading | escape }} <span aria-hidden="true"></span></summary>
+        {{ block.settings.content }}
+      </details>
+    {%- endfor -%}
   </div>
 </section>
 
@@ -46,13 +45,29 @@
 {
   "name": "Crufts 2027 competition",
   "settings": [
+    { "type": "text", "id": "crufts_logo_alt", "label": "Crufts logo alt text", "default": "Crufts Royal Kennel Club" },
+    { "type": "text", "id": "barkin_logo_alt", "label": "Barkin logo alt text", "default": "Barkin & Meowson" },
+    { "type": "text", "id": "banner_text", "label": "Banner text", "default": "Official supporter of Crufts 2027" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Win Tickets To Crufts 2027 This Christmas!" },
+    { "type": "textarea", "id": "intro", "label": "Introduction", "default": "Tell us your favourite Christmas memory with your dog for a chance to win." },
+    { "type": "richtext", "id": "prizes", "label": "Prizes", "default": "<p><strong>1st prize (1 winner):</strong> 2 Best in Show Final tickets* + Anniversary Goodie Bag (RRP £100)</p><p><strong>2nd prize (2 winners):</strong> 2 Day tickets* + Anniversary Goodie Bag (RRP £100)</p><p><strong>3rd prize (3 winners):</strong> 2 Day tickets* + £50 Barkin &amp; Meowson voucher</p>" },
+    { "type": "text", "id": "entry_heading", "label": "Entry heading", "default": "To enter" },
+    { "type": "richtext", "id": "entry_steps", "label": "Entry instructions", "default": "<p>1. Follow @crufts and @barkin_and_meowson on Instagram or Facebook</p><p>2. Fill in the form</p>" },
+    { "type": "textarea", "id": "bonus_entry", "label": "Bonus entry", "default": "Bonus entry: share a Christmas photo of your dog on your stories and tag us both" },
+    { "type": "textarea", "id": "fine_print", "label": "Fine print", "default": "Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets valid 7 March 2027 only; Day tickets valid any one day, 4–7 March 2027." },
+    { "type": "text", "id": "klaviyo_form_id", "label": "Klaviyo form ID", "info": "Enter the ID from the Klaviyo embed code, for example ABC123. Klaviyo's onsite JavaScript must be enabled in the theme." }
+  ],
+  "blocks": [
     {
-      "type": "text",
-      "id": "klaviyo_form_id",
-      "label": "Klaviyo form ID",
-      "info": "Enter the ID from the Klaviyo embed code, for example ABC123. Klaviyo's onsite JavaScript must be enabled in the theme."
+      "type": "accordion",
+      "name": "Accordion",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "What's in the goodie bag" },
+        { "type": "richtext", "id": "content", "label": "Content", "default": "<p>Limited Edition Tote Bag · 2 in 1 Shampoo &amp; Conditioner · Protecting Nose &amp; Paw Balm · MedExpert Hypoallergenic No Rinse Cleansing Spray · MedExpert Hypoallergenic Pet Grooming Wipes (60 pcs) · Limited Edition Tennis Ball · Limited Edition Travel Bag</p>" },
+        { "type": "checkbox", "id": "open_by_default", "label": "Open by default", "default": true }
+      ]
     }
   ],
-  "presets": [{ "name": "Crufts 2027 competition" }]
+  "presets": [{ "name": "Crufts 2027 competition", "blocks": [{ "type": "accordion" }] }]
 }
 {% endschema %}

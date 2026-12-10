@@ -1,0 +1,26 @@
+.crufts-competition{background:#f5f3f0;color:#292522;font-family:Arial,sans-serif}
+.crufts-competition__banner{background:#292522;text-align:center;padding:0 20px 34px}
+.crufts-competition__logos{display:flex;align-items:flex-start;justify-content:center;gap:44px;height:113px}
+.crufts-competition__logos img{display:block;object-fit:contain}
+.crufts-competition__crufts-logo{width:193px;height:auto}
+.crufts-competition__barkin-logo{width:96px;height:104px;object-fit:contain;mix-blend-mode:screen}
+.crufts-competition__banner p{margin:18px 0 0;color:#d5b777;font-size:20px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.crufts-competition__content{max-width:1720px;margin:auto;padding:85px 20px 14px}
+.crufts-competition__grid{display:grid;grid-template-columns:minmax(0, .79fr) minmax(0, 1fr);gap:72px;align-items:start}
+.crufts-competition h1{margin:0 0 36px;font-family:Georgia,serif;font-size:clamp(46px,4.2vw,72px);font-weight:700;line-height:1.08;letter-spacing:-.025em}
+.crufts-competition__intro{font-size:28px;line-height:1.4;margin:0 0 38px}
+.crufts-competition__prizes,.crufts-competition__form{background:#fff;border:1px solid #dedede;border-radius:5px;padding:36px}
+.crufts-competition__prizes p,.crufts-competition__entry p{font-size:23px;line-height:1.5;margin:0 0 14px}
+.crufts-competition__prizes p:last-child,.crufts-competition__entry p:last-child{margin-bottom:0}
+.crufts-competition__entry{margin-top:36px}
+.crufts-competition__entry h2{font-family:inherit;font-size:23px;font-weight:700;margin:0 0 14px}
+.crufts-competition__muted,.crufts-competition__fine-print{color:#807b78}
+.crufts-competition__fine-print{font-size:20px;line-height:1.25;margin:36px 0 0}
+.crufts-competition__form{padding:48px;min-height:150px}
+.crufts-competition__goodie{border-top:1px solid #d0cecb;border-bottom:1px solid #d0cecb;margin-top:60px;padding:22px 0 24px;font-size:22px}
+.crufts-competition__goodie summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;list-style:none}
+.crufts-competition__goodie summary::-webkit-details-marker{display:none}
+.crufts-competition__goodie summary span:after{content:'+'}
+.crufts-competition__goodie[open] summary span:after{content:'−'}
+.crufts-competition__goodie p{line-height:1.65;margin:16px 0 0}
+@media(max-width:749px){.crufts-competition__banner{padding-bottom:25px}.crufts-competition__logos{height:86px;gap:26px}.crufts-competition__crufts-logo{width:145px}.crufts-competition__barkin-logo{width:72px;height:80px}.crufts-competition__banner p{font-size:13px;letter-spacing:.12em}.crufts-competition__content{padding:48px 20px 20px}.crufts-competition__grid{grid-template-columns:1fr;gap:32px}.crufts-competition h1{font-size:42px;margin-bottom:24px}.crufts-competition__intro{font-size:21px;margin-bottom:26px}.crufts-competition__prizes,.crufts-competition__form{padding:24px}.crufts-competition__prizes p,.crufts-competition__entry p,.crufts-competition__entry h2{font-size:18px}.crufts-competition__fine-print{font-size:16px}.crufts-competition__goodie{font-size:17px;margin-top:40px}}

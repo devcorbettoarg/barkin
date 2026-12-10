@@ -1,0 +1,58 @@
+{{ 'crufts-2027-competition.css' | asset_url | stylesheet_tag }}
+
+<section class="crufts-competition">
+  <div class="crufts-competition__banner">
+    <div class="crufts-competition__logos">
+      <img class="crufts-competition__crufts-logo" src="{{ 'crufts-2027-logo.png' | asset_url }}" alt="Crufts Royal Kennel Club" width="1794" height="1124">
+      <img class="crufts-competition__barkin-logo" src="{{ 'crufts-barkin-logo.png' | asset_url }}" alt="Barkin &amp; Meowson" width="360" height="391">
+    </div>
+    <p>Official supporter of Crufts 2027</p>
+  </div>
+
+  <div class="crufts-competition__content">
+    <div class="crufts-competition__grid">
+      <div class="crufts-competition__details">
+        <h1>Win Tickets To Crufts 2027 This Christmas!</h1>
+        <p class="crufts-competition__intro">Tell us your favourite Christmas memory with your dog for a chance to win.</p>
+        <div class="crufts-competition__prizes">
+          <p><strong>1st prize (1 winner):</strong> 2 Best in Show Final tickets* + Anniversary Goodie Bag (RRP £100)</p>
+          <p><strong>2nd prize (2 winners):</strong> 2 Day tickets* + Anniversary Goodie Bag (RRP £100)</p>
+          <p><strong>3rd prize (3 winners):</strong> 2 Day tickets* + £50 Barkin &amp; Meowson voucher</p>
+        </div>
+        <div class="crufts-competition__entry">
+          <h2>To enter</h2>
+          <p>1. Follow @crufts and @barkin_and_meowson on Instagram or Facebook</p>
+          <p>2. Fill in the form</p>
+          <p class="crufts-competition__muted">Bonus entry: share a Christmas photo of your dog on your stories and tag us both</p>
+        </div>
+        <p class="crufts-competition__fine-print">Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets valid 7 March 2027 only; Day tickets valid any one day, 4–7 March 2027.</p>
+      </div>
+      <div class="crufts-competition__form">
+        {%- if section.settings.klaviyo_form_id != blank -%}
+          <div class="klaviyo-form-{{ section.settings.klaviyo_form_id | strip | escape }}"></div>
+        {%- elsif request.design_mode -%}
+          <p>Add the Klaviyo form ID in this section’s settings to display the entry form.</p>
+        {%- endif -%}
+      </div>
+    </div>
+    <details class="crufts-competition__goodie" open>
+      <summary>What's in the goodie bag <span aria-hidden="true"></span></summary>
+      <p>Limited Edition Tote Bag · 2 in 1 Shampoo &amp; Conditioner · Protecting Nose &amp; Paw Balm · MedExpert Hypoallergenic No Rinse Cleansing Spray · MedExpert Hypoallergenic Pet Grooming Wipes (60 pcs) · Limited Edition Tennis Ball · Limited Edition Travel Bag</p>
+    </details>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Crufts 2027 competition",
+  "settings": [
+    {
+      "type": "text",
+      "id": "klaviyo_form_id",
+      "label": "Klaviyo form ID",
+      "info": "Enter the ID from the Klaviyo embed code, for example ABC123. Klaviyo's onsite JavaScript must be enabled in the theme."
+    }
+  ],
+  "presets": [{ "name": "Crufts 2027 competition" }]
+}
+{% endschema %}

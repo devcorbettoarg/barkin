@@ -2,8 +2,7 @@
   assign fallback_asset = section.settings.fallback_asset | default: 'hero-shopping.webp'
   assign fallback_src = fallback_asset | asset_url
   assign heading_tag = section.settings.heading_tag | default: 'h2'
-    assign hero_subheading = section.settings.subheading 
-
+  assign hero_subheading = section.settings.subheading 
   assign hero_heading = section.settings.heading | newline_to_br
   assign hero_text = section.settings.text
   assign hero_image_alt = section.settings.heading

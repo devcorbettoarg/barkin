@@ -29,7 +29,7 @@
       </div>
       <div class="crufts-competition__form">
         {%- if section.settings.klaviyo_form_id != blank -%}
-          <div class="klaviyo-form-{{ section.settings.klaviyo_form_id | strip | escape }}"></div>
+        {{ section.settings.klaviyo_form_id }}
         {%- elsif request.design_mode -%}
           <p>Add the Klaviyo form ID in this section’s settings to display the entry form.</p>
         {%- endif -%}

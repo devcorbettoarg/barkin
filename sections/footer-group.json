@@ -17,12 +17,13 @@
         "directory": {
           "type": "menu",
           "settings": {
-            "heading": "Directory",
+            "heading": "ИНФОРМАЦИЯ",
             "menu": "footer-menu-directory"
           }
         },
         "connect": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "heading": "Connect",
             "content": "",
@@ -32,8 +33,8 @@
         "resources": {
           "type": "menu",
           "settings": {
-            "heading": "Resources",
-            "menu": "footer-menu-resouces"
+            "heading": "ЗА КЛИЕНТИ",
+            "menu": "eu-customer-information"
           }
         }
       },

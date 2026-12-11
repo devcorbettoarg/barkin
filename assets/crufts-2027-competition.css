@@ -17,7 +17,7 @@
 .crufts-competition__muted,.crufts-competition__fine-print{color:#807b78}
 .crufts-competition__fine-print{font-size:16px;line-height:1.4;margin:36px 0 0}
 .crufts-competition__form{padding:48px;min-height:150px}
-.crufts-competition__goodie{border-top:1px solid #d0cecb;border-bottom:1px solid #d0cecb;margin-top:60px;padding:22px 0 24px;font-size:18px}
+.crufts-competition__goodie{border-top:1px solid #d0cecb;border-bottom:0px solid #d0cecb;margin-top:30px;padding:22px 0 24px;font-size:18px}
 .crufts-competition__goodie summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;list-style:none}
 .crufts-competition__goodie summary::-webkit-details-marker{display:none}
 .crufts-competition__goodie summary span:after{content:'+'}

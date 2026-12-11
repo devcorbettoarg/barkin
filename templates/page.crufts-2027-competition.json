@@ -19,10 +19,19 @@
             "content": "<p>Limited Edition Tote Bag · 2 in 1 Shampoo &amp; Conditioner · Protecting Nose &amp; Paw Balm · MedExpert Hypoallergenic No Rinse Cleansing Spray · MedExpert Hypoallergenic Pet Grooming Wipes (60 pcs) · Limited Edition Tennis Ball · Limited Edition Travel Bag</p>",
             "open_by_default": true
           }
+        },
+        "accordion_JUEffK": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Terms & Conditions",
+            "content": "<ul><li>Closes 3 January 2027 at 11:59pm (UK time). Later entries will not be counted.</li><li>Open to UK residents aged 18 and over.</li><li>Best in Show tickets valid 7 March 2027 only. Day tickets valid any one day, 4–7 March 2027.</li><li>Winners selected at random and contacted by DM from our official Instagram or Facebook account; they must reply within 24 hours or a new winner is drawn.</li><li>Prizes are non-transferable, with no cash alternative.</li><li>By entering, you agree to these terms and our Privacy Policy.</li><li>Not sponsored, endorsed or run by Instagram or Facebook. We will never ask for payment by email or DM.</li></ul>",
+            "open_by_default": true
+          }
         }
       },
       "block_order": [
-        "accordion_EKAtdn"
+        "accordion_EKAtdn",
+        "accordion_JUEffK"
       ],
       "settings": {
         "crufts_logo_alt": "Crufts Royal Kennel Club",

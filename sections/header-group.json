@@ -15,7 +15,7 @@
       "type": "barkin-header",
       "name": "Barkin header - BFCM",
       "settings": {
-        "announcement": "Free delivery on orders above £25",
+        "announcement": "EXCLUSIVE CHRISTMAS OFFER: Shop 3 for 2",
         "menu": "main-menu-desktop",
         "mobile_menu": "main-menu-mobile",
         "enable_country_selector": true,

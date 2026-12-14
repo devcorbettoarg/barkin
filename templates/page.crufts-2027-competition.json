@@ -24,7 +24,7 @@
           "type": "accordion",
           "settings": {
             "heading": "Terms & Conditions",
-            "content": "<ul><li>Closes 3 January 2027 at 11:59pm (UK time). Later entries will not be counted.</li><li>Open to UK residents aged 18 and over.</li><li>Best in Show tickets valid 7 March 2027 only. Day tickets valid any one day, 4–7 March 2027.</li><li>Winners selected at random and contacted by DM from our official Instagram or Facebook account; they must reply within 24 hours or a new winner is drawn.</li><li>Prizes are non-transferable, with no cash alternative.</li><li>By entering, you agree to these terms and our Privacy Policy.</li><li>Not sponsored, endorsed or run by Instagram or Facebook. We will never ask for payment by email or DM.</li></ul>",
+            "content": "<ul><li>Closes 3 January 2027 at 11:59pm (UK time). Later entries will not be counted.</li><li>Open to UK residents aged 18 and over.</li><li>Best in Show tickets valid 7 March 2027 only. Day tickets valid any one day, 4–7 March 2027.</li><li>Winners will be<strong> </strong>selected at random and contacted via DM from our official Instagram or Facebook account</li><li>Prizes are non-transferable, with no cash alternative.</li><li>By entering, you agree to these terms and our Privacy Policy.</li><li>Not sponsored, endorsed or run by Instagram or Facebook. We will never ask for payment by email or DM.</li></ul>",
             "open_by_default": true
           }
         }
@@ -38,7 +38,7 @@
         "barkin_logo_alt": "Barkin & Meowson",
         "banner_text": "Official supporter of Crufts 2027",
         "heading": "Win Tickets To Crufts 2027 This Christmas!",
-        "intro": "Tell us your favourite Christmas memory with your dog for a chance to win.",
+        "intro": "Tell us your favourite Christmas memory with your dog for a chance to win. Good luck!",
         "prize_1_label": "1st prize (1 winner):",
         "prize_1_text": "2 Best in Show Final tickets* + Anniversary Goodie Bag (RRP £100)",
         "prize_2_label": "2nd prize (2 winners):",
@@ -46,11 +46,11 @@
         "prize_3_label": "3rd prize (3 winners):",
         "prize_3_text": "2 Day tickets* + £50 Barkin & Meowson voucher",
         "entry_heading": "To enter",
-        "entry_step_1": "1. Follow @crufts and @barkin_and_meowson on Instagram or Facebook",
-        "entry_step_2": "2. Fill in the form",
+        "entry_step_1": "1. Follow @crufts and @barkin_and_meowson on Instagram and/or Facebook",
+        "entry_step_2": "2. Fill in your details on the form provided on this page",
         "bonus_entry": "Bonus entry: share a Christmas photo of your dog on your stories and tag us both",
-        "fine_print": "Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets valid 7 March 2027 only; Day tickets valid any one day, 4–7 March 2027.",
-        "klaviyo_form_id": "<div class=\"klaviyo-form-RWLXc3\"></div>"
+        "fine_print": "Closes 3 January 2027, 11:59pm (UK). UK residents 18+. *Best in Show tickets are valid 7 March 2027 only. * Day tickets valid any one day 4-7 March 2027. Travel to/from show is not included in prize",
+        "klaviyo_form_id": ""
       }
     }
   },

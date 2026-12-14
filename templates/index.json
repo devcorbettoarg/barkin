@@ -11,6 +11,7 @@
   "sections": {
     "barkin_hero_qDHxdw": {
       "type": "barkin-hero",
+      "disabled": true,
       "settings": {
         "figma_node": "20:1774",
         "image": "shopify://shop_images/General_Fill_Image_Section.jpg",
@@ -51,7 +52,6 @@
     },
     "barkin_hero_FXWm64": {
       "type": "barkin-hero",
-      "disabled": true,
       "name": "Barkin hero - 3 for 2",
       "settings": {
         "figma_node": "20:1774",

@@ -44,6 +44,14 @@
             "answer": "<p>Yes, after placing your order, you should receive an email confirmation. If you don’t see it, please check your spam folder.</p>"
           }
         },
+        "subscriptions_cancel": {
+          "type": "question",
+          "settings": {
+            "category": "Subscriptions",
+            "question": "How do I cancel or manage my subscription?",
+            "answer": "<p>You can manage or cancel your subscription at any time, in either of two ways:</p><p><strong>1. From your confirmation email.</strong> When you subscribe, we send you an email confirming your subscription. Click <strong>“Manage subscriptions”</strong> in that email, then scroll down and click <strong>“Cancel subscription”</strong>.</p><p><strong>2. From your account.</strong> Log in to your account on our website, click <strong>“Manage subscriptions”</strong> at the top of the page, then click <strong>“Cancel subscription”</strong>.</p><p>Once cancelled, you won’t be charged again. If you have any trouble, <a href=\"/pages/contact\">contact us</a> and we’ll take care of it for you.</p>"
+          }
+        },
         "shipping_where": {
           "type": "question",
           "settings": {
@@ -145,6 +153,7 @@
         "ordering_payment",
         "ordering_stock",
         "ordering_confirmation",
+        "subscriptions_cancel",
         "shipping_where",
         "shipping_time",
         "returns_product",

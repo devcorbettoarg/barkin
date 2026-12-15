@@ -150,6 +150,9 @@
         "complementary",
         "share"
       ],
+      "custom_css": [
+        "price__badge-sale {display: none;}"
+      ],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",

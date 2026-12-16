@@ -50,6 +50,7 @@
         },
         "loop_subscriptions_loop_widget_CTArtH": {
           "type": "shopify://apps/loop-subscriptions/blocks/loop_widget/267a7c64-5cb3-4552-b817-5485165f0a0b",
+          "disabled": true,
           "settings": {}
         },
         "quantity_selector": {
@@ -436,6 +437,7 @@
       "block_order": [
         "judge_me_reviews_review_widget_4KBcgj"
       ],
+      "disabled": true,
       "settings": {
         "include_margins": true
       }
@@ -456,6 +458,7 @@
       "block_order": [
         "judge_me_reviews_review_widget_qc4H8X"
       ],
+      "disabled": true,
       "settings": {
         "include_margins": true
       }

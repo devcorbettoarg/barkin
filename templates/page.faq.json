@@ -94,6 +94,7 @@
         },
         "products_sulphates": {
           "type": "question",
+          "disabled": true,
           "settings": {
             "category": "Продукти",
             "question": "Шампоаните ви за домашни любимци без сулфати ли са?",

@@ -299,6 +299,7 @@
     },
     "barkin_quiz": {
       "type": "barkin-hero",
+      "disabled": true,
       "settings": {
         "figma_node": "20:1768",
         "fallback_asset": "hero-quiz.webp",

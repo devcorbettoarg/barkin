@@ -151,7 +151,9 @@
         "share"
       ],
       "custom_css": [
-        ".price .price__badge-sale {display: none !important;}"
+        ".price .price__badge-sale {display: none !important;}",
+        ".price .price__badge-sale,.price .price__badge-sold-out {color: #ffffff !important;}",
+        ".price .price__badge-sold-out {color: #ffffff !important;}"
       ],
       "settings": {
         "enable_sticky_info": true,

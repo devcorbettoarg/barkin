@@ -30,7 +30,9 @@
     "product-grid": {
       "type": "main-collection-product-grid",
       "custom_css": [
-        ".card__badge .badge.color-scheme-4 {display: none !important;}"
+        ".card__badge .badge.color-scheme-4 {display: none !important;}",
+        ".price .price__badge-sale,.price .price__badge-sold-out {color: #ffffff !important;}",
+        ".price .price__badge-sold-out {color: #ffffff !important;}"
       ],
       "settings": {
         "products_per_page": 16,

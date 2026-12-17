@@ -151,7 +151,7 @@
         "share"
       ],
       "custom_css": [
-        "price__badge-sale {display: none;}"
+        ".price .price__badge-sale {display: none !important;}"
       ],
       "settings": {
         "enable_sticky_info": true,

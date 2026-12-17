@@ -521,7 +521,7 @@
         "problem_7": {
           "type": "problem",
           "settings": {
-            "tab": "Home Mess",
+            "tab": "Грижа за дома",
             "collection": "pet-home-cleaning",
             "product": "",
             "fallback_asset": "product-spray.webp",

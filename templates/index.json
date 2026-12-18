@@ -374,7 +374,7 @@
       "type": "barkin-hero",
       "settings": {
         "figma_node": "20:1774",
-        "image": "shopify://shop_images/hero-about.webp",
+        "image": "shopify://shop_images/General_Fill_Image_Section.webp",
         "fallback_asset": "hero-about.jpg",
         "heading": "Повече за Barkin & Meowson",
         "heading_tag": "h1",

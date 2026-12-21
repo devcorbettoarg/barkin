@@ -14,7 +14,7 @@
     "barkin_header": {
       "type": "barkin-header",
       "settings": {
-        "announcement": "Безплатна доставка за поръчки над €40.",
+        "announcement": "Безплатна доставка за поръчки над €25.",
         "menu": "link-list-1",
         "mobile_menu": "link-list",
         "enable_country_selector": true,

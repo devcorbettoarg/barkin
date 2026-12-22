@@ -13,6 +13,7 @@
   "sections": {
     "barkin_header": {
       "type": "barkin-header",
+      "disabled": true,
       "name": "Barkin header - BFCM",
       "settings": {
         "announcement": "EXCLUSIVE CHRISTMAS OFFER: Shop 3 for 2",
@@ -32,7 +33,6 @@
     },
     "barkin_header_ztxFqi": {
       "type": "barkin-header",
-      "disabled": true,
       "name": "Free gift",
       "settings": {
         "announcement": "All orders placed from 21st December to3rd January will be dispatched from 4th January. As a thank you for yourpatience, in return all orders will receive free shipping and a complimentary Ear Micellar Water",

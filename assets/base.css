@@ -3738,3 +3738,6 @@ body
 
 
 }
+.rebuy-carousel__pagination {
+  display:none !important;
+}
